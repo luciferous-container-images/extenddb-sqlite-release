@@ -9,7 +9,7 @@ ExtendDB 本体には SQLite 版のリリースビルドのコンテナイメー
 ghcr.io/luciferous-container-images/extenddb-sqlite-release:<version>
 ```
 
-- `<version>`: ExtendDB のバージョン（例: `1.1.0`）
+- `<version>`: ExtendDB のバージョン（例: `1.3.0`）
 - `latest`: 最新として公開したバージョン
 - 対応アーキテクチャ: `linux/amd64` / `linux/arm64`
 
@@ -23,7 +23,7 @@ ghcr.io/luciferous-container-images/extenddb-sqlite-release:<version>
 docker run --rm \
   -p 18443:18443 \
   -v "$(pwd)/data:/var/lib/extenddb" \
-  ghcr.io/luciferous-container-images/extenddb-sqlite-release:1.1.0
+  ghcr.io/luciferous-container-images/extenddb-sqlite-release:latest
 ```
 
 > [!NOTE]
@@ -33,7 +33,7 @@ docker run --rm \
 引数を指定すると `CMD` を上書きできます（`ENTRYPOINT` は `extenddb`）。
 
 ```bash
-docker run --rm ghcr.io/luciferous-container-images/extenddb-sqlite-release:1.1.0 --version
+docker run --rm ghcr.io/luciferous-container-images/extenddb-sqlite-release:latest --version
 ```
 
 ## イメージの仕様

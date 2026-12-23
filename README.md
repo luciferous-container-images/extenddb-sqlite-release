@@ -9,7 +9,7 @@ ExtendDB itself does not provide a release container image for the SQLite backen
 ghcr.io/luciferous-container-images/extenddb-sqlite-release:<version>
 ```
 
-- `<version>`: ExtendDB version (e.g. `1.1.0`)
+- `<version>`: ExtendDB version (e.g. `1.3.0`)
 - `latest`: the version most recently published as latest
 - Supported architectures: `linux/amd64` / `linux/arm64`
 
@@ -23,7 +23,7 @@ For how to write the config file, see the [ExtendDB documentation](https://githu
 docker run --rm \
   -p 18443:18443 \
   -v "$(pwd)/data:/var/lib/extenddb" \
-  ghcr.io/luciferous-container-images/extenddb-sqlite-release:1.1.0
+  ghcr.io/luciferous-container-images/extenddb-sqlite-release:latest
 ```
 
 > [!NOTE]
@@ -33,7 +33,7 @@ docker run --rm \
 You can override `CMD` by passing arguments (`ENTRYPOINT` is `extenddb`).
 
 ```bash
-docker run --rm ghcr.io/luciferous-container-images/extenddb-sqlite-release:1.1.0 --version
+docker run --rm ghcr.io/luciferous-container-images/extenddb-sqlite-release:latest --version
 ```
 
 ## Image details
